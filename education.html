@@ -1,0 +1,339 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Education | Mokshith H S</title>
+
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+
+<style>
+.education-page {
+    padding-top: 40px;
+    padding-bottom: 60px;
+}
+
+.page-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.page-heading h1 {
+    font-size: 2.5rem;
+}
+
+.education-card, .semester-card {
+    background: var(--surface, #fff);
+    color: var(--text, #222);
+    border: 1px solid var(--border, #ddd);
+    border-radius: 18px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.06);
+}
+
+.education-card h2, .semester-card h2 {
+    color: var(--accent, #2563eb);
+    margin-bottom: 15px;
+}
+
+.education-card p {
+    line-height: 1.9;
+}
+
+.current-card {
+    border-left: 5px solid #16a34a;
+}
+
+.status {
+    color: #16a34a;
+    font-weight: bold;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    margin-top: 15px;
+}
+
+.marks-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 500px;
+}
+
+.marks-table th,
+.marks-table td {
+    padding: 13px;
+    text-align: left;
+    border-bottom: 1px solid var(--border, #ddd);
+}
+
+.marks-table th {
+    background: rgba(100,120,150,.13);
+}
+
+.marks-table tr:hover {
+    background: rgba(100,120,150,.07);
+}
+
+.pass {
+    color: #16a34a;
+    font-weight: bold;
+}
+
+@media(max-width:600px) {
+    .education-page {
+        padding: 25px 12px;
+    }
+
+    .education-card, .semester-card {
+        padding: 16px;
+    }
+
+    .page-heading h1 {
+        font-size: 2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ORIGINAL WEBSITE NAVIGATION -->
+<nav class="navbar">
+    <div class="container nav-inner">
+
+        <a href="index.html" class="logo">MOKSHITH.</a>
+
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="education.html" class="active">Education</a>
+            <a href="certificates.html">Certificates</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+            <a href="documents/resume.pdf" target="_blank">Resume</a>
+        </div>
+
+        <div class="nav-actions">
+            <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">
+                🌙
+            </button>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+                ☰
+            </button>
+        </div>
+
+    </div>
+</nav>
+
+<main class="container section education-page">
+
+    <div class="page-heading">
+        <p>MY ACADEMIC JOURNEY</p>
+        <h1>My Education</h1>
+        <p>My qualifications, academic achievements and semester-wise results.</p>
+    </div>
+
+    <!-- ENGINEERING -->
+    <section class="education-card current-card">
+        <h2>Bachelor of Engineering (B.E.)</h2>
+        <h3>Computer Science and Engineering</h3>
+
+        <p>
+            <strong>College:</strong> Rajeev Institute of Technology (RIT)<br>
+            <strong>Location:</strong> Hassan, Karnataka<br>
+            <strong>University:</strong> Visvesvaraya Technological University (VTU)<br>
+            <strong>Current Semester:</strong>
+            <span class="status">5th Semester – Currently Pursuing</span>
+        </p>
+    </section>
+
+    <!-- PUC -->
+    <section class="education-card">
+        <h2>Pre-University Course (PUC)</h2>
+        <p>
+            <strong>College:</strong> Pragna PU College<br>
+            <strong>Location:</strong> Hassan District, Karnataka<br>
+            <strong>Year:</strong> 2024<br>
+            <strong>Marks:</strong> 525 / 600<br>
+            <strong>Percentage:</strong> 87.50%
+        </p>
+    </section>
+
+    <!-- SSLC -->
+    <section class="education-card">
+        <h2>SSLC</h2>
+        <p>
+            <strong>School:</strong> St. Joseph's English Medium High School<br>
+            <strong>Location:</strong> Sakaleshpura, Hassan District, Karnataka<br>
+            <strong>Year:</strong> 2022<br>
+            <strong>Marks:</strong> 597 / 625<br>
+            <strong>Percentage:</strong> 95.52%<br>
+            <strong>Grade:</strong> A+
+        </p>
+    </section>
+
+    <div class="page-heading">
+        <p>ACADEMIC PERFORMANCE</p>
+        <h1>Semester-wise Results</h1>
+    </div>
+
+    <!-- SEMESTER 1 -->
+    <section class="semester-card">
+        <h2>Semester 1</h2>
+        <p>December 2024 / January 2025</p>
+
+        <div class="table-wrapper">
+        <table class="marks-table">
+            <tr><th>Subject</th><th>Marks</th></tr>
+            <tr><td>Math for CSE</td><td>55</td></tr>
+            <tr><td>Chemistry</td><td>72</td></tr>
+            <tr><td>Engineering Drawing</td><td>88</td></tr>
+            <tr><td>Communicative English</td><td>74</td></tr>
+            <tr><td>Indian Constitution</td><td>61</td></tr>
+            <tr><td>Innovation & Design Thinking</td><td>75</td></tr>
+            <tr><td>Python Programming</td><td>74</td></tr>
+            <tr><td>Electronics Engineering</td><td>77</td></tr>
+        </table>
+        </div>
+    </section>
+
+    <!-- SEMESTER 2 -->
+    <section class="semester-card">
+        <h2>Semester 2</h2>
+        <p>June / July 2025</p>
+
+        <div class="table-wrapper">
+        <table class="marks-table">
+            <tr><th>Subject</th><th>Marks</th></tr>
+            <tr><td>Mathematics II</td><td>65</td></tr>
+            <tr><td>Applied Physics</td><td>66</td></tr>
+            <tr><td>C Programming</td><td>69</td></tr>
+            <tr><td>Professional Writing Skills</td><td>72</td></tr>
+            <tr><td>Samskrutika Kannada</td><td>88</td></tr>
+            <tr><td>Health Foundations</td><td>81</td></tr>
+            <tr><td>Civil Engineering</td><td>79</td></tr>
+            <tr><td>Renewable Energy</td><td>63</td></tr>
+        </table>
+        </div>
+    </section>
+
+    <!-- SEMESTER 3 -->
+    <section class="semester-card">
+        <h2>Semester 3</h2>
+        <p>December 2025 / January 2026</p>
+
+        <div class="table-wrapper">
+        <table class="marks-table">
+            <tr><th>Subject</th><th>Marks</th></tr>
+            <tr><td>Mathematics for CS</td><td>72</td></tr>
+            <tr><td>Digital Design & Computer Organisation</td><td>71</td></tr>
+            <tr><td>Operating Systems</td><td>75</td></tr>
+            <tr><td>Data Structures & Algorithms</td><td>59</td></tr>
+            <tr><td>DSA Lab</td><td>67</td></tr>
+            <tr><td>Social Connect</td><td>92</td></tr>
+            <tr><td>Physical Education</td><td>75</td></tr>
+            <tr><td>OOP with Java</td><td>65</td></tr>
+            <tr><td>Data Visualization with Python</td><td>95</td></tr>
+        </table>
+        </div>
+    </section>
+
+    <!-- SEMESTER 4 -->
+    <section class="semester-card">
+        <h2>Semester 4</h2>
+        <p>May / June 2026 Examination</p>
+
+        <div class="table-wrapper">
+        <table class="marks-table">
+            <tr>
+                <th>Code</th>
+                <th>Subject</th>
+                <th>Internal</th>
+                <th>External</th>
+                <th>Total</th>
+                <th>Result</th>
+            </tr>
+
+            <tr>
+                <td>BCS401</td>
+                <td>Analysis & Design of Algorithms</td>
+                <td>35</td><td>21</td><td>56</td>
+                <td class="pass">P</td>
+            </tr>
+            <tr>
+                <td>BCS402</td>
+                <td>Microcontrollers</td>
+                <td>42</td><td>24</td><td>66</td>
+                <td class="pass">P</td>
+            </tr>
+            <tr>
+                <td>BCS403</td>
+                <td>Database Management Systems</td>
+                <td>44</td><td>19</td><td>63</td>
+                <td class="pass">P</td>
+            </tr>
+            <tr>
+                <td>BCSL404</td>
+                <td>Analysis & Design of Algorithms Lab</td>
+                <td>45</td><td>48</td><td>93</td>
+                <td class="pass">P</td>
+            </tr>
+            <tr>
+                <td>BBOC407</td>
+                <td>Biology for Computer Engineers</td>
+                <td>42</td><td>18</td><td>60</td>
+                <td class="pass">P</td>
+            </tr>
+            <tr>
+                <td>BUHK408</td>
+                <td>Universal Human Values Course</td>
+                <td>42</td><td>26</td><td>68</td>
+                <td class="pass">P</td>
+            </tr>
+            <tr>
+                <td>BPEK459</td>
+                <td>Physical Education</td>
+                <td>76</td><td>0</td><td>76</td>
+                <td class="pass">P</td>
+            </tr>
+            <tr>
+                <td>BCS405A</td>
+                <td>Discrete Mathematical Structures</td>
+                <td>42</td><td>33</td><td>75</td>
+                <td class="pass">P</td>
+            </tr>
+            <tr>
+                <td>BCSL456D</td>
+                <td>Technical Writing Using LaTeX Lab</td>
+                <td>50</td><td>48</td><td>98</td>
+                <td class="pass">P</td>
+            </tr>
+        </table>
+        </div>
+
+        <p class="status">Result: All 9 subjects passed.</p>
+        <p>Result announced: 23 July 2026</p>
+    </section>
+
+    <!-- SEMESTER 5 -->
+    <section class="semester-card current-card">
+        <h2>Semester 5</h2>
+        <p class="status">Currently Pursuing</p>
+        <p>
+            Currently studying the 5th semester of
+            Computer Science and Engineering at
+            Rajeev Institute of Technology, Hassan.
+        </p>
+        <p>Results will be updated after completion.</p>
+    </section>
+
+</main>
+
+</body>
+</html>
