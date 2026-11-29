@@ -2,341 +2,99 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mokshith H S | Portfolio</title>
-
-<style>
-:root {
-  --bg:#f5f8fc; --surface:#fff; --text:#17243b;
-  --muted:#64748b; --accent:#087f8c; --blue:#3159c9;
-  --border:#e2e8f0; --shadow:0 12px 35px rgba(30,50,80,.08);
-}
-body.dark {
-  --bg:#0b1425; --surface:#142139; --text:#f2f6ff;
-  --muted:#aab8cd; --accent:#58dfc0; --blue:#91aaff;
-  --border:#293951; --shadow:0 12px 35px rgba(0,0,0,.2);
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:85px}
-body{font-family:"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;transition:.3s}
-a{text-decoration:none;color:inherit}
-.container{width:90%;max-width:1150px;margin:auto}
-header{position:sticky;top:0;z-index:100;background:var(--surface);border-bottom:1px solid var(--border)}
-.navbar{min-height:75px;display:flex;justify-content:space-between;align-items:center}
-.logo{font-size:24px;font-weight:900;letter-spacing:1px}
-.logo span{color:var(--accent)}
-nav{display:flex;align-items:center;gap:17px}
-nav a{font-size:13px;color:var(--muted);font-weight:600}
-nav a:hover{color:var(--accent)}
-.nav-actions{display:flex;gap:10px}
-.icon-btn{background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:9px;padding:9px 12px;cursor:pointer;font-size:17px}
-.menu-btn{display:none}
-
-.hero{min-height:88vh;display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:50px;padding:65px 0}
-.eyebrow{color:var(--accent);font-weight:800;font-size:13px;letter-spacing:3px}
-.hero h1{font-size:clamp(43px,6vw,75px);line-height:1.15;margin:18px 0;letter-spacing:-2px}
-.hero h1 span{color:var(--blue)}
-.typing-line{font-size:21px;font-weight:700;min-height:38px}
-#typing{color:var(--accent)}
-.cursor{animation:blink .8s infinite}
-@keyframes blink{50%{opacity:0}}
-.hero-description{color:var(--muted);max-width:600px;margin-top:20px}
-.buttons{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
-.btn{display:inline-block;padding:12px 22px;border-radius:9px;border:1px solid var(--border);font-weight:700;transition:.3s}
-.btn.primary{background:var(--accent);color:white;border-color:var(--accent)}
-.btn:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
-.profile-wrap{display:flex;justify-content:center;position:relative}
-.profile-circle{width:min(320px,75vw);aspect-ratio:1;border-radius:50%;padding:9px;background:linear-gradient(135deg,var(--accent),var(--blue),#a8c5ff);box-shadow:0 15px 45px #3159c933;animation:float 5s ease-in-out infinite}
-.profile-circle img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%;border:5px solid var(--surface)}
-.profile-caption{position:absolute;bottom:5px;right:0;background:var(--surface);padding:12px 17px;border-radius:12px;box-shadow:var(--shadow);font-weight:700;font-size:13px}
-@keyframes float{50%{transform:translateY(-12px)}}
-
-section{padding:85px 0}
-.section-heading{margin-bottom:35px}
-.section-heading small{color:var(--accent);letter-spacing:3px;font-weight:800}
-.section-heading h2{font-size:37px;margin:7px 0}
-.section-heading p{color:var(--muted);max-width:700px}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.grid.three{grid-template-columns:repeat(3,1fr)}
-.card{background:var(--surface);border:1px solid var(--border);padding:25px;border-radius:17px;box-shadow:var(--shadow);transition:.35s}
-.card:hover{transform:translateY(-7px);border-color:var(--accent)}
-.card h3{margin:10px 0}
-.card p{color:var(--muted);font-size:14px}
-.card-icon{font-size:30px}
-.tag{display:inline-block;padding:4px 11px;background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent);border-radius:20px;font-size:12px;margin:10px 4px 0 0;font-weight:700}
-.highlight{color:var(--accent);font-size:25px;font-weight:900;margin-top:10px}
-
-.timeline{border-left:2px solid var(--accent);padding-left:25px;margin-left:8px}
-.timeline-item{position:relative;margin-bottom:27px}
-.timeline-item:before{content:"";position:absolute;left:-32px;top:9px;height:12px;width:12px;border-radius:50%;background:var(--accent)}
-.timeline-item p{color:var(--muted)}
-details{margin-top:12px}
-summary{color:var(--accent);cursor:pointer;font-weight:700}
-.table-wrap{overflow-x:auto;margin-top:12px}
-table{width:100%;border-collapse:collapse;font-size:13px}
-td,th{padding:9px;border-bottom:1px solid var(--border);text-align:left}
-th{color:var(--accent)}
-
-/* Certificate image previews */
-.certificate-image{
-  width:100%;
-  height:190px;
-  object-fit:contain;
-  background:#f1f5f9;
-  border:1px solid var(--border);
-  border-radius:10px;
-  padding:5px;
-  display:block;
-}
-.certificate-card .btn{margin-top:17px;font-size:13px;padding:8px 15px}
-.project-card{min-height:210px}
-.contact-box{background:var(--surface);border:1px solid var(--border);box-shadow:var(--shadow);padding:50px 20px;text-align:center;border-radius:22px}
-.contact-box p{color:var(--muted);margin:12px auto 25px}
-.social-links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
-footer{text-align:center;padding:25px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
-.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}
-.reveal.visible{opacity:1;transform:translateY(0)}
-
-@media(max-width:950px){
- nav{display:none;position:absolute;left:0;right:0;top:75px;background:var(--surface);border-bottom:1px solid var(--border);padding:22px 5%;flex-direction:column;align-items:flex-start}
- nav.open{display:flex}
- .menu-btn{display:block}
- .hero{grid-template-columns:1fr;text-align:center}
- .hero-description{margin-left:auto;margin-right:auto}
- .buttons{justify-content:center}
- .profile-wrap{grid-row:1}
-}
-@media(max-width:650px){
- .grid,.grid.three{grid-template-columns:1fr}
- .section-heading h2{font-size:30px}
- section{padding:60px 0}
- .hero{min-height:auto}
- .hero h1{letter-spacing:-1px}
-}
-@media(prefers-reduced-motion:reduce){
- *,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
- .reveal{opacity:1;transform:none}
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mokshith H S | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
-
 <body>
-<header>
-<div class="container navbar">
-<a href="#home" class="logo">MOKSHITH<span>.</span></a>
-<nav id="navigation">
-<a href="#home">Home</a><a href="#about">About</a>
-<a href="#education">Education</a><a href="#results">Results</a>
-<a href="#certificates">Certificates</a><a href="#skills">Skills</a>
-<a href="#projects">Projects</a><a href="#contact">Contact</a>
+
+<nav class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo">MOKSHITH.</a>
+
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="education.html">Education</a>
+      <a href="certificates.html">Certificates</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+      <a href="documents/resume.pdf" target="_blank">Resume ↗</a>
+    </div>
+
+    <div class="nav-actions">
+      <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">🌙</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </div>
 </nav>
-<div class="nav-actions">
-<button class="icon-btn" id="themeBtn" aria-label="Switch theme">🌙</button>
-<button class="icon-btn menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
-</div>
-</div>
-</header>
 
-<main>
-<!-- HOME -->
-<div class="container hero" id="home">
-<div class="reveal">
-<div class="eyebrow">WELCOME TO MY PERSONAL PORTFOLIO</div>
-<h1>Hello, I'm<br><span>Mokshith H S</span></h1>
-<div class="typing-line">I'm a <span id="typing"></span><span class="cursor">|</span></div>
-<p class="hero-description">A Computer Science and Engineering student at Rajeev Institute of Technology, Hassan. Passionate about technology, innovation, software development and continuous learning.</p>
-<div class="buttons">
-<a href="#about" class="btn primary">Explore My Portfolio ↗</a>
-<a href="./documents/resume.pdf" class="btn" download>Download Resume ↓</a>
-</div>
-</div>
+<main class="container hero">
+  <div class="reveal">
+    <div class="eyebrow">WELCOME TO MY PORTFOLIO</div>
 
-<div class="profile-wrap reveal">
-<div class="profile-circle">
-<img src="./images/profile.jpg" alt="Mokshith H S profile photograph"
-onerror="this.style.display='none';this.parentElement.style.background='#dbeafe';this.parentElement.innerHTML='<p style=\'display:grid;place-items:center;height:100%;color:#17243b;font-weight:bold\'>Photo not found</p>';">
-</div>
-<div class="profile-caption">🎓 CSE | 5th Semester</div>
-</div>
-</div>
+    <h1>
+      Hello, I'm<br>
+      <span class="gradient-text">Mokshith H S</span>
+    </h1>
 
-<!-- ABOUT -->
-<section id="about"><div class="container">
-<div class="section-heading"><small>01 / ABOUT ME</small><h2>Get to Know Me</h2><p>A little introduction about my education, interests and ambitions.</p></div>
-<div class="grid">
-<div class="card reveal"><div class="card-icon">👨‍💻</div><h3>Who Am I?</h3><p>I am Mokshith H S, currently pursuing Bachelor of Engineering in Computer Science and Engineering. I enjoy exploring technology and developing my technical knowledge.</p></div>
-<div class="card reveal"><div class="card-icon">🎯</div><h3>My Ambition</h3><p>My goal is to become a skilled technology professional, build useful solutions and continuously improve my knowledge.</p></div>
-<div class="card reveal"><div class="card-icon">🚘</div><h3>Career Interests</h3><p>Software development, Artificial Intelligence, data visualization and automotive technology.</p></div>
-<div class="card reveal"><div class="card-icon">🌱</div><h3>Beyond Academics</h3><p>Technical events, organizing student activities, project exhibitions and community awareness.</p></div>
-</div></div></section>
+    <h2>Computer Science & Engineering Student</h2>
 
-<!-- EDUCATION -->
-<section id="education"><div class="container">
-<div class="section-heading"><small>02 / MY ACADEMIC JOURNEY</small><h2>Education</h2><p>My educational journey from school to engineering.</p></div>
-<div class="card reveal"><div class="timeline">
-<div class="timeline-item"><h3>Bachelor of Engineering – CSE</h3><p><strong>Rajeev Institute of Technology</strong></p><p>Hassan, Karnataka, India</p><p>Affiliated with Visvesvaraya Technological University</p><span class="tag">Currently studying – 5th Semester</span></div>
-<div class="timeline-item"><h3>Pre-University Course</h3><p><strong>Pragna PU College</strong></p><p>Hassan District, Karnataka</p><p>Year: 2024</p><div class="highlight">525 / 600</div></div>
-<div class="timeline-item"><h3>SSLC – Secondary School</h3><p><strong>St. Joseph's English Medium High School</strong></p><p>Sakaleshpura, Hassan District, Karnataka</p><p>Year: 2022</p><div class="highlight">597 / 625</div><span class="tag">95.52%</span><span class="tag">A+ Grade</span></div>
-</div></div></div></section>
+    <p>
+      Passionate about technology, software development,
+      Artificial Intelligence and automotive technology.
+      I enjoy learning new skills and building creative ideas.
+    </p>
 
-<!-- RESULTS -->
-<section id="results"><div class="container">
-<div class="section-heading"><small>03 / ACADEMIC PERFORMANCE</small><h2>VTU Examination Results</h2><p>Subject-wise total marks from my shared provisional university result records.</p></div>
-<div class="grid">
-<div class="card reveal"><h3>Semester 1</h3><p>December 2024 / January 2025</p><details><summary>View all subject marks</summary><div class="table-wrap"><table>
-<tr><th>Subject</th><th>Total</th></tr>
-<tr><td>Mathematics for CSE</td><td>55</td></tr><tr><td>Chemistry</td><td>72</td></tr><tr><td>Engineering Drawing</td><td>88</td></tr><tr><td>Communicative English</td><td>74</td></tr><tr><td>Indian Constitution</td><td>61</td></tr><tr><td>Innovation and Design Thinking</td><td>75</td></tr><tr><td>Python Programming</td><td>74</td></tr><tr><td>Electronics Engineering</td><td>77</td></tr>
-</table></div></details></div>
+    <div class="hero-buttons">
+      <a href="about.html" class="btn btn-primary">Explore My Profile →</a>
+      <a href="documents/resume.pdf" class="btn btn-outline" target="_blank">
+        View Resume ↗
+      </a>
+    </div>
+  </div>
 
-<div class="card reveal"><h3>Semester 2</h3><p>June / July 2025</p><details><summary>View all subject marks</summary><div class="table-wrap"><table>
-<tr><th>Subject</th><th>Total</th></tr>
-<tr><td>Mathematics II</td><td>65</td></tr><tr><td>Applied Physics</td><td>66</td></tr><tr><td>Principles of Programming Using C</td><td>69</td></tr><tr><td>Professional Writing Skills in English</td><td>72</td></tr><tr><td>Samskrutika Kannada</td><td>88</td></tr><tr><td>Scientific Foundations of Health</td><td>81</td></tr><tr><td>Introduction to Civil Engineering</td><td>79</td></tr><tr><td>Renewable Energy Sources</td><td>63</td></tr>
-</table></div></details></div>
-
-<div class="card reveal"><h3>Semester 3</h3><p>December 2025 / January 2026</p><details><summary>View all subject marks</summary><div class="table-wrap"><table>
-<tr><th>Subject</th><th>Total</th></tr>
-<tr><td>Mathematics for Computer Science</td><td>72</td></tr><tr><td>Digital Design and Computer Organization</td><td>71</td></tr><tr><td>Operating Systems</td><td>75</td></tr><tr><td>Data Structures and Applications</td><td>59</td></tr><tr><td>Data Structures Lab</td><td>67</td></tr><tr><td>Social Connect and Responsibility</td><td>92</td></tr><tr><td>Physical Education</td><td>75</td></tr><tr><td>OOP with Java</td><td>65</td></tr><tr><td>Data Visualization with Python</td><td>95</td></tr>
-</table></div></details></div>
-
-<div class="card reveal"><h3>Semester 4</h3><p>May / June 2026</p><details><summary>View all subject marks</summary><div class="table-wrap"><table>
-<tr><th>Subject</th><th>Total</th></tr>
-<tr><td>Analysis and Design of Algorithms</td><td>56</td></tr><tr><td>Microcontrollers</td><td>66</td></tr><tr><td>Database Management Systems</td><td>63</td></tr><tr><td>Algorithms Lab</td><td>93</td></tr><tr><td>Biology for Computer Engineers</td><td>60</td></tr><tr><td>Universal Human Values</td><td>68</td></tr><tr><td>Physical Education</td><td>76</td></tr><tr><td>Discrete Mathematical Structures</td><td>75</td></tr><tr><td>Technical Writing Using LaTeX Lab</td><td>98</td></tr>
-</table></div></details></div>
-</div>
-<p style="color:var(--muted);font-size:13px;margin-top:20px">Semester 5: Currently pursuing. Results will be added when available.</p>
-</div></section>
-
-<!-- CERTIFICATES: now includes visible image previews -->
-<section id="certificates"><div class="container">
-<div class="section-heading"><small>04 / PROFESSIONAL LEARNING</small><h2>My Certifications</h2><p>Courses completed through Infosys Springboard.</p></div>
-<div class="grid three">
-
-<div class="card certificate-card reveal">
-<img class="certificate-image" src="./certificates/html5.jpg" alt="HTML5 certificate" loading="lazy">
-<h3>HTML5 – The Language</h3><p>Infosys Springboard</p><p>Completed: 25 November 2026</p>
-<a href="./certificates/html5.jpg" target="_blank" rel="noopener" class="btn">View Certificate ↗</a>
-</div>
-
-<div class="card certificate-card reveal">
-<img class="certificate-image" src="./certificates/computational-theory.jpg" alt="Computational Theory certificate" loading="lazy">
-<h3>Computational Theory: Using Turing, Transducers, & Complexity Classes</h3><p>Infosys Springboard</p><p>Completed: 25 November 2026</p>
-<a href="./certificates/computational-theory.jpg" target="_blank" rel="noopener" class="btn">View Certificate ↗</a>
-</div>
-
-<div class="card certificate-card reveal">
-<img class="certificate-image" src="./certificates/automata.jpg" alt="Finite Automata certificate" loading="lazy">
-<h3>Computational Theory: Language Principle & Finite Automata Theory</h3><p>Infosys Springboard</p><p>Completed: 26 November 2026</p>
-<a href="./certificates/automata.jpg" target="_blank" rel="noopener" class="btn">View Certificate ↗</a>
-</div>
-
-</div>
-</div></section>
-
-<!-- SKILLS -->
-<section id="skills"><div class="container">
-<div class="section-heading"><small>05 / TECHNOLOGY</small><h2>Technical Interests</h2><p>Technologies and computer science areas I have studied or am exploring.</p></div>
-<div class="grid three">
-<div class="card reveal"><div class="card-icon">💻</div><h3>Programming</h3><p>C, Python and Java fundamentals.</p></div>
-<div class="card reveal"><div class="card-icon">🌐</div><h3>Web Development</h3><p>HTML5, CSS and JavaScript.</p></div>
-<div class="card reveal"><div class="card-icon">🗄️</div><h3>Database</h3><p>Database Management Systems and SQL fundamentals.</p></div>
-<div class="card reveal"><div class="card-icon">📊</div><h3>Data Visualization</h3><p>Data visualization using Python.</p></div>
-<div class="card reveal"><div class="card-icon">🧩</div><h3>Computer Science</h3><p>Data structures, algorithms and operating systems.</p></div>
-<div class="card reveal"><div class="card-icon">🚘</div><h3>Automotive Technology</h3><p>Interested in software and technology used in automobiles.</p></div>
-</div></div></section>
-
-<!-- PROJECTS AND ACTIVITIES -->
-<section id="projects"><div class="container">
-<div class="section-heading"><small>06 / MY WORK</small><h2>Projects & Activities</h2><p>A showcase of my technical and extracurricular journey.</p></div>
-<div class="grid three">
-<div class="card project-card reveal"><div class="card-icon">💡</div><h3>Engineering Projects</h3><p>A space for my academic projects, source code, technologies and demonstrations.</p><span class="tag">Projects</span></div>
-<div class="card project-card reveal"><div class="card-icon">💻</div><h3>TECHNOVATE26 & CODOTHON</h3><p>Participated in coordinating TECHNOVATE26, a 24-hour hackathon, and an 8-hour CODOTHON through the Technovate Club.</p><span class="tag">Technical Events</span></div>
-<div class="card project-card reveal"><div class="card-icon">🎓</div><h3>Project Expo</h3><p>Helped coordinate a project expo through the Technovate Club, showcasing projects by senior students and PU students. Also participated in the event.</p><span class="tag">Event Coordination</span></div>
-<div class="card project-card reveal"><div class="card-icon">🌍</div><h3>Digital Payment Awareness</h3><p>Participated in a rural community awareness activity about digital payments and UPI.</p><span class="tag">Community Activity</span></div>
-</div></div></section>
-
-<!-- RESUME -->
-<section id="resume"><div class="container">
-<div class="contact-box reveal">
-<div class="eyebrow">MY PROFESSIONAL PROFILE</div>
-<h2 style="font-size:32px;margin:10px">Interested in My Journey?</h2>
-<p>View or download my resume to learn more about my education, interests and skills.</p>
-<a href="./documents/resume.pdf" download class="btn primary">Download My Resume ↓</a>
-</div></div></section>
-
-<!-- CONTACT -->
-<section id="contact"><div class="container">
-<div class="section-heading"><small>07 / CONTACT</small><h2>Let's Connect</h2><p>Open to learning, collaboration and new opportunities.</p></div>
-<div class="contact-box reveal">
-<div class="card-icon">✉️</div><h2>Get in Touch</h2>
-<p>Feel free to connect with me through email and professional platforms.</p>
-<div class="buttons" style="justify-content:center">
-<a href="mailto:mokshithhs451@gmail.com" class="btn primary">Email Me</a>
-</div>
-<div class="social-links">
-<a href="https://www.linkedin.com/in/mokshith-gowda-498b7a441/" target="_blank" rel="noopener" class="btn">LinkedIn ↗</a>
-<a href="https://github.com/mokshithhs451" target="_blank" rel="noopener" class="btn">GitHub ↗</a>
-</div>
-</div></div></section>
+  <div class="hero-image-wrap reveal">
+    <div class="orbit"></div>
+    <img src="images/profile.jpg" alt="Mokshith H S" class="hero-image">
+  </div>
 </main>
 
-<footer>© <span id="year"></span> Mokshith H S. Designed and developed with passion.</footer>
+<section class="section">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">EXPLORE</div>
+      <h2>Discover My Journey</h2>
+      <p class="subtitle">Explore my education, achievements and activities.</p>
+    </div>
 
-<script>
-const menuBtn=document.getElementById("menuBtn");
-const navigation=document.getElementById("navigation");
+    <div class="grid">
+      <a href="about.html" class="card">
+        <div class="card-icon">👨‍💻</div>
+        <h3>About Me</h3>
+        <p>Learn about my background and interests.</p>
+      </a>
 
-menuBtn.addEventListener("click",()=>{
-  navigation.classList.toggle("open");
-});
-navigation.querySelectorAll("a").forEach(link=>{
-  link.addEventListener("click",()=>navigation.classList.remove("open"));
-});
+      <a href="education.html" class="card">
+        <div class="card-icon">🎓</div>
+        <h3>Education</h3>
+        <p>Explore my academic journey and achievements.</p>
+      </a>
 
-const themeBtn=document.getElementById("themeBtn");
-themeBtn.addEventListener("click",()=>{
-  document.body.classList.toggle("dark");
-  const dark=document.body.classList.contains("dark");
-  themeBtn.textContent=dark?"☀️":"🌙";
-});
+      <a href="certificates.html" class="card">
+        <div class="card-icon">🏆</div>
+        <h3>Certificates</h3>
+        <p>View my professional learning certificates.</p>
+      </a>
+    </div>
+  </div>
+</section>
 
-const words=["CSE Student","Technology Enthusiast","Future Developer","Continuous Learner"];
-let wordIndex=0,charIndex=0,deleting=false;
+<footer>
+  © 2026 Mokshith H S. All Rights Reserved.
+</footer>
 
-function typeText(){
-  const current=words[wordIndex];
-  const typing=document.getElementById("typing");
-  typing.textContent=current.substring(0,charIndex);
-  if(!deleting){
-    charIndex++;
-    if(charIndex>current.length){
-      deleting=true;
-      setTimeout(typeText,1100);
-      return;
-    }
-  }else{
-    charIndex--;
-    if(charIndex<0){
-      deleting=false;
-      charIndex=0;
-      wordIndex=(wordIndex+1)%words.length;
-    }
-  }
-  setTimeout(typeText,deleting?45:90);
-}
-typeText();
-
-const observer=new IntersectionObserver(entries=>{
-  entries.forEach(entry=>{
-    if(entry.isIntersecting){
-      entry.target.classList.add("visible");
-      observer.unobserve(entry.target);
-    }
-  });
-},{threshold:0.12});
-
-document.querySelectorAll(".reveal").forEach(element=>observer.observe(element));
-document.getElementById("year").textContent=new Date().getFullYear();
-</script>
 </body>
 </html>
